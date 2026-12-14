@@ -42,14 +42,48 @@ $$\text{CompletionDays} = \frac{\text{CompletionHours}}{24}$$
 
 ---
 
-## 🧩 Recommended Module Layout
+ 🧩 Recommended Module Layout
 
-```text
+text
 02-real-estate-vod/
 ├── raw/
 │   └── building-construction-v1.xlsx   # Raw reference spreadsheet for building construction
 ├── src/
 │   └── buildingConstruction.ts         # TypeScript implementation of construction calculations
+
+
+🔄 Current Status & Update Roadmap (v2)
+
+    Current Status: Extracted baseline construction formulas, reference scenarios, and TypeScript calculation logic within core-algorithms.
+
+    Upcoming Updates:
+
+        Clarify column/constant naming and convert calculations to exact scaled/integer arithmetic to prevent floating-point drift.
+
+        Define system behavior when LaunchedHappiness changes mid-construction.
+
+        Connect building metrics to 01-tokenomics-economy, 03-governance-had-e-tasar, and 08-spatial-3d-ecosystem.
+
+
+
 ├── docs/
 │   └── building-construction-spec.md   # Extended notes, dynamic happiness rules, and VOD integration
 └── README.md
+
+
+
+
+👨‍💻 Author & Maintainer
+
+    Name: Parsa Abolhasani Rad
+
+    Role: Senior Blockchain Developer & Full-Stack Web3 Engineer
+
+    Affiliation: Member of the Iran Blockchain Association
+
+    GitHub: https://github.com/ParsaAbolhasani
+
+    LinkedIn: https://www.linkedin.com/in/parsa-abolhasani-rad-
+
+
+    
